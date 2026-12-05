@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Referencias utilizadas para la creación y el estudio de la feria | Bioquímica</title>
+  <meta name="description" content="Apresentação em vídeo e referências bibliográficas utilizadas na criação e no estudo da feira de Bioquímica.">
+  <meta name="theme-color" content="#0b1f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f2a'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%23d8b46a'%3E%E2%9A%97%3C/text%3E%3C/svg%3E">
+
+  <style>
+    :root {
+      --ink: #0b1f2a;
+      --ink-soft: #16313f;
+      --paper: #f5f1e8;
+      --paper-soft: #fffdf8;
+      --accent: #d8b46a;
+      --accent-deep: #a9823c;
+      --teal: #4fb3a5;
+      --muted: #6e7d80;
+      --line: rgba(11, 31, 42, 0.14);
+      --shadow: 0 24px 60px rgba(6, 24, 31, 0.18);
+      --font-sans: "Segoe UI", Inter, system-ui, -apple-system, Arial, sans-serif;
+      --font-serif: Georgia, "Times New Roman", "Source Serif 4", Cambria, serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% -10%, rgba(79, 179, 165, 0.22), transparent 38rem),
+        radial-gradient(circle at 92% 8%, rgba(216, 180, 106, 0.22), transparent 34rem),
+        var(--paper);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.35;
+      background-image:
+        linear-gradient(rgba(11, 31, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(11, 31, 42, 0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black, transparent 70%);
+      z-index: 0;
+    }
+
+    .hero,
+    .content { position: relative; z-index: 1; }
+
+    .hero {
+      padding: clamp(3rem, 7vw, 5.5rem) 1.25rem;
+      text-align: center;
+      color: #f8f5ed;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(79, 179, 165, 0.24), transparent 60%),
+        linear-gradient(150deg, #071820 0%, #0b1f2a 55%, #123945 100%);
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -4px;
+      width: min(420px, 70%);
+      height: 4px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.65), transparent);
+    }
+
+    .hero__inner { max-width: 900px; margin: 0 auto; }
+
+    h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5.6vw, 3.7rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      text-wrap: balance;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .content {
+      width: min(1120px, 100% - 2.5rem);
+      margin: 0 auto;
+      padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+    }
+
+    .panel {
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      padding: clamp(1.25rem, 3.5vw, 2.25rem);
+    }
+
+    .panel + .panel { margin-top: clamp(2rem, 5vw, 3.25rem); }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      flex: 1 1 auto;
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 3.2vw, 2rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .download {
+      flex: 0 0 auto;
+      align-self: center;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      border-radius: 10px;
+      background: var(--ink);
+      color: #fff8e8;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .download:hover {
+      transform: translateY(-2px);
+      background: var(--ink-soft);
+    }
+
+    .download:focus-visible,
+    a:focus-visible,
+    video:focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 3px;
+    }
+
+    .video-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #041014;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), 0 14px 30px rgba(6, 24, 31, 0.22);
+      aspect-ratio: 16 / 9;
+    }
+
+    .video-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .video-frame video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #041014;
+    }
+
+    .reference-list {
+      list-style: none;
+      counter-reset: ref;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-serif);
+      font-size: clamp(0.98rem, 2.1vw, 1.06rem);
+      line-height: 1.72;
+      color: #1d2c33;
+    }
+
+    .reference-list li {
+      counter-increment: ref;
+      position: relative;
+      padding: 1.15rem 0 1.15rem 3.1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .reference-list li::before {
+      content: counter(ref, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      top: 1.25rem;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--accent-deep);
+    }
+
+    .reference-list p { margin: 0; }
+
+    .reference-list a {
+      color: #146b6b;
+      text-decoration-color: rgba(20, 107, 107, 0.35);
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+
+    .reference-list a:hover { text-decoration-color: currentColor; }
+
+    @media (max-width: 680px) {
+      .content { width: min(100% - 1.5rem, 1120px); }
+      .panel { border-radius: 16px; }
+      .section-heading { gap: 0.8rem; }
+      .download { align-self: flex-start; }
+      .video-frame { border-radius: 12px; }
+      .reference-list li { padding-left: 2.3rem; }
+      .reference-list li::before { top: 1.3rem; font-size: 0.62rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .download { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <h1 lang="es">Referencias utilizadas para la creación y el estudio de la feria</h1>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="panel" aria-labelledby="video-title">
+      <h2 id="video-title" class="sr-only">Vídeo de apresentação</h2>
+      <div class="video-frame">
+        <video autoplay muted loop playsinline controls preload="metadata" aria-label="Vídeo de apresentação do trabalho de Bioquímica">
+          <source src="Rick%20Astley%20%20%20Never%20Gonna%20Give%20You%20Up.mp4" type="video/mp4">
+          Seu navegador não oferece suporte a vídeo HTML5.
+        </video>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="references-title">
+      <div class="section-heading">
+        <h2 id="references-title">Referências bibliográficas</h2>
+        <a class="download" href="referencias.txt" download aria-label="Baixar arquivo de referências em TXT">Baixar .txt</a>
+      </div>
+
+      <ol class="reference-list">
+        <li>
+          <p>Rodrigues JFM. Hipoglicémia - Da Bioquímica à Clínica [dissertação de mestrado]. Lisboa: Universidade Lusófona de Humanidades e Tecnologias; 2014. <a href="https://recil.ulusofona.pt/server/api/core/bitstreams/e525cb70-09fb-4076-9faa-2992d9b91b55/content" target="_blank" rel="noopener noreferrer">Disponível em</a>.</p>
+        </li>
+        <li>
+          <p>Lascano Garcés MO, Vera Mera AM, Marcillo Carvajal CP. Caracterización bioquímica, inmunológica y hematológica de la población infantil en la parroquia Pedro Pablo Gómez [tesis de grado en línea]. Jipijapa: Universidad Estatal del Sur de Manabí; 2026. <a href="http://repositorio.unesum.edu.ec/handle/53000/9084" target="_blank" rel="noopener noreferrer">Disponível em</a>.</p>
+        </li>
+        <li>
+          <p>Gonçalves LF, Rosa BR, Ramos ITT, Feder JB, Messina JRM, Barreira RM, et al. Impact of Mesotherapy with Sodium Deoxycholate on Liver: Metabolic- and Sex-Specific Insights in Swiss mice. An Acad Bras Cienc. 2025;97(1):e20240363. doi: <a href="https://doi.org/10.1590/0001-3765202520240363" target="_blank" rel="noopener noreferrer">10.1590/0001-3765202520240363</a>. PMID: 39936654. <a href="https://pubmed.ncbi.nlm.nih.gov/39936654/" target="_blank" rel="noopener noreferrer">Disponível em</a>.</p>
+        </li>
+        <li>
+          <p>Singh SK, Sarma MS. Hereditary fructose intolerance: a comprehensive review. World J Clin Pediatr. 2022;11(4):321-9. doi: <a href="https://doi.org/10.5409/wjcp.v11.i4.321" target="_blank" rel="noopener noreferrer">10.5409/wjcp.v11.i4.321</a>.</p>
+        </li>
+        <li>
+          <p>Tang M, Chen X, Ni Q, Lu Y, Wu B, Wang H, et al. Estimation of hereditary fructose intolerance prevalence in the Chinese population. Orphanet J Rare Dis. 2022;17:326. doi: <a href="https://doi.org/10.1186/s13023-022-02487-3" target="_blank" rel="noopener noreferrer">10.1186/s13023-022-02487-3</a>.</p>
+        </li>
+        <li>
+          <p>Panis B, Janssen LEF, Lefeber DJ, Simons N, Rubio-Gozalbo ME, Brouwers MCGJ. Development of tools to facilitate the diagnosis of hereditary fructose intolerance. JIMD Rep. 2023. doi: <a href="https://doi.org/10.1002/jmd2.12379" target="_blank" rel="noopener noreferrer">10.1002/jmd2.12379</a>.</p>
+        </li>
+        <li>
+          <p>Cano A, Alcalde C, Belanger-Quintana A, Cañedo-Villarroya E, Ceberio L, Chumillas-Calzada S, et al. Vitamin C and folate status in hereditary fructose intolerance. Eur J Clin Nutr. 2022;76(12):1733-9. doi: <a href="https://doi.org/10.1038/s41430-022-01178-3" target="_blank" rel="noopener noreferrer">10.1038/s41430-022-01178-3</a>.</p>
+        </li>
+        <li>
+          <p>Cano A, Alcalde C, Belanger-Quintana A, et al. Correction to: Vitamin C and folate status in hereditary fructose intolerance. Eur J Clin Nutr. 2023;77:1103. doi: <a href="https://doi.org/10.1038/s41430-023-01334-3" target="_blank" rel="noopener noreferrer">10.1038/s41430-023-01334-3</a>.</p>
+        </li>
+        <li>
+          <p>Garbowski L, Walasek M, Firszt R, Chilińska-Kopko E, Błażejewska-Gała P, Popielnicki D, Dzięcioł-Anikiej Z. A Case Study of a Rare Disease (Fructosemia) Diagnosed in a Patient with Abdominal Pain. J Clin Med. 2024 Jun 10;13(12):3394. doi: <a href="https://doi.org/10.3390/jcm13123394" target="_blank" rel="noopener noreferrer">10.3390/jcm13123394</a>. PMID: 38929922. PMCID: PMC11204229. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11204229/" target="_blank" rel="noopener noreferrer">Disponível em</a>.</p>
+        </li>
+        <li>
+          <p>Higuera Carrillo M, Vallejo Tamayo S, Vargas Sandoval M. When fruit turns harmful: late diagnosis of hereditary fructose intolerance in a pediatric patient. A case report and literature review. Case Rep Med. 2026;2026:9866803.</p>
+        </li>
+        <li>
+          <p>Baynes JW, Dominiczak MH. Medical biochemistry. 6th ed. Philadelphia: Elsevier.</p>
+        </li>
+        <li>
+          <p>Nelson DL, Cox MM. Lehninger principles of biochemistry. 8th ed. New York: W.H. Freeman; 2021.</p>
+        </li>
+        <li>
+          <p>Hannou SA, Haslam DE, McKeown NM, Herman MA. Fructose metabolism and metabolic disease. J Clin Invest. 2018;128(2):545-55. doi: <a href="https://doi.org/10.1172/JCI96702" target="_blank" rel="noopener noreferrer">10.1172/JCI96702</a>.</p>
+        </li>
+        <li>
+          <p>Jang C, Hui S, Lu W, Cowan AJ, Morscher RJ, Lee G, et al. The small intestine converts dietary fructose into glucose and organic acids. Cell Metab. 2018;27(2):351-61.e3. doi: <a href="https://doi.org/10.1016/j.cmet.2017.12.016" target="_blank" rel="noopener noreferrer">10.1016/j.cmet.2017.12.016</a>.</p>
+        </li>
+        <li>
+          <p>Ali M, Rellos P, Cox TM. Hereditary fructose intolerance. J Med Genet. 1998;35(5):353-365. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1051277/" target="_blank" rel="noopener noreferrer">Disponível em</a>.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
