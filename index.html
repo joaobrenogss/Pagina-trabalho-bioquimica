@@ -3,295 +3,256 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Referencias utilizadas para la creación y el estudio de la feria | Bioquímica</title>
-  <meta name="description" content="Presentación en video y referencias bibliográficas utilizadas en la creación y el estudio de la feria de Bioquímica.">
-  <meta name="theme-color" content="#0b2430">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2430'/%3E%3Cpath d='M32 12l17 10v20L32 52 15 42V22z' fill='none' stroke='%23d9bd84' stroke-width='3'/%3E%3C/svg%3E">
+  <title>Intolerancia hereditaria a la fructosa | Feria de Bioquímica</title>
+  <meta name="description" content="Intolerancia hereditaria a la fructosa: mecanismo, síntomas, diagnóstico y tratamiento. Video de presentación y referencias de la feria de Bioquímica.">
+  <meta name="theme-color" content="#fe9b06">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fe9b06'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23fff3d9' stroke='%232c0f5e' stroke-width='4'/%3E%3Cpath d='M32 18c0-6 4-9 9-9' fill='none' stroke='%232c0f5e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --navy: #0b2430;
-      --navy-deep: #06171f;
-      --ivory: #f6f3ec;
-      --card: #fffefb;
-      --text: #1c2b32;
-      --muted: #5b6b70;
-      --gold: #a8803c;
-      --gold-light: #d9bd84;
-      --teal: #17646a;
-      --line: #ddd5c3;
-      --radius: 8px;
-      --font-sans: "Public Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
-      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    :root{
+      --orange:#fe9b06; --orange-deep:#e07f00;
+      --purple:#2c0f5e; --lilac:#8a79d6; --lilac-soft:#efeafb;
+      --cream:#fff3d9; --yellow:#fddc3c; --paper:#fff9ee;
+      --blue:#2b3990; --teal:#0e8f95; --line:#f0dfb8; --text:#2a1850;
+      --radius:22px;
+      --font-head:Fredoka,"Baloo 2","Trebuchet MS",system-ui,sans-serif;
+      --font-body:Nunito,"Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+      --font-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
     }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
+    body{margin:0;font-family:var(--font-body);color:var(--text);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    .layout{display:grid;grid-template-columns:minmax(320px,35%) 1fr;min-height:100vh}
 
-    body {
-      margin: 0;
-      font-family: var(--font-sans);
-      color: var(--text);
-      background: var(--ivory);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      padding-left: env(safe-area-inset-left, 0px);
-      padding-right: env(safe-area-inset-right, 0px);
+    /* Columna lateral */
+    .rail{position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto;display:flex;flex-direction:column;gap:1.75rem;
+      padding:clamp(1.5rem,3vw,2.5rem) clamp(1.25rem,3vw,2.5rem);background:var(--orange);color:var(--purple)}
+    .logo{width:min(300px,100%)}
+    h1{margin:0;font-family:var(--font-head);font-weight:700;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1;letter-spacing:-.01em;color:var(--purple);
+      -webkit-text-stroke:.16em var(--cream);paint-order:stroke fill;text-shadow:0 4px 0 rgba(44,15,94,.15)}
+    .tema{display:inline-block;margin:1rem 0 0;padding:.5rem 1rem;border-radius:14px;background:var(--cream);font-family:var(--font-head);font-weight:600;font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.25}
+
+    .credits{background:var(--cream);border-radius:var(--radius);padding:1.1rem 1.25rem;box-shadow:0 6px 0 rgba(44,15,94,.12)}
+    .credits h2{margin:0 0 .4rem;font-family:var(--font-head);font-size:1.05rem;font-weight:600;color:var(--blue)}
+    .credits h2:not(:first-child){margin-top:1rem}
+    .credits ul{list-style:none;margin:0;padding:0;font-size:1rem;line-height:1.5}
+    .credits p{margin:0;font-size:1rem}
+
+    .nav{display:flex;flex-direction:column;gap:.25rem;margin-top:auto}
+    .nav a{display:block;padding:.55rem .9rem;border-radius:12px;color:var(--purple);font-weight:700;text-decoration:none}
+    .nav a:hover{background:rgba(255,243,217,.6)}
+
+    /* Contenido */
+    .main{padding:clamp(1.25rem,4vw,3.5rem) clamp(1rem,4.5vw,3.5rem)}
+    .inner{max-width:860px;margin-inline:auto}
+    .block+.block{margin-top:clamp(2.25rem,5vw,3.5rem)}
+    h2.t{margin:0 0 1.1rem;font-family:var(--font-head);font-weight:600;font-size:clamp(1.45rem,3.4vw,1.95rem);line-height:1.2;color:var(--purple)}
+    .head{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;margin-bottom:1.1rem}
+    .head h2.t{margin:0}
+
+    .video-frame{border-radius:var(--radius);overflow:hidden;background:#150727;aspect-ratio:16/9;box-shadow:0 8px 0 rgba(44,15,94,.14)}
+    .video-frame video{display:block;width:100%;height:100%;object-fit:contain}
+
+    .card{background:var(--cream);border-radius:var(--radius);padding:clamp(1rem,3vw,1.75rem);box-shadow:0 6px 0 rgba(224,127,0,.25)}
+
+    .enzima{display:grid;grid-template-columns:150px 1fr;gap:1rem 1.5rem;align-items:center}
+    .enzima img{width:150px;border-radius:50%;mix-blend-mode:multiply}
+    .enzima h3{margin:0;font-family:var(--font-head);font-weight:600;font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.15}
+    .pill{margin:.9rem 0 0;display:inline-block;padding:.45rem 1rem;border-radius:14px;background:var(--yellow);font-weight:800;line-height:1.3}
+
+    .steps{list-style:none;counter-reset:s;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+    .steps li{counter-increment:s;position:relative;text-align:center;font-weight:800;line-height:1.3}
+    .steps .ico{position:relative;width:min(130px,100%);aspect-ratio:1;margin:0 auto .6rem;border-radius:50%;border:3px solid var(--purple);background:var(--cream);overflow:hidden;display:grid;place-items:center}
+    .steps .ico img{width:68%}
+    .steps li::before{content:counter(s);position:absolute;top:-6px;left:calc(50% - 72px);z-index:1;width:1.7rem;height:1.7rem;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:#fff;font-size:.85rem;line-height:1}
+    @media(min-width:761px){
+      .steps li:not(:last-child)::after{content:"";position:absolute;top:calc(min(130px,100%)/2 - 10px);right:-1.05rem;width:0;height:0;border:10px solid transparent;border-left:14px solid var(--lilac);border-right:0}
     }
+    .glucagon{margin:1.5rem 0 0;padding:.9rem 1.25rem;border-radius:16px;background:var(--yellow);border:3px solid #b98400;font-family:var(--font-head);font-weight:600;font-size:clamp(1.2rem,3vw,1.6rem);text-align:center}
 
-    .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+    .sintomas{list-style:none;margin:0;padding:clamp(1rem,3vw,1.5rem);display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;background:var(--yellow);border-radius:var(--radius);box-shadow:0 6px 0 rgba(185,132,0,.35)}
+    .sintomas li{text-align:center;font-weight:800;line-height:1.25}
+    .sintomas img{width:100%;max-width:150px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto .5rem}
 
-    /* ---------- Cabecera ---------- */
-    .hero {
-      position: relative;
-      overflow: hidden;
-      color: #f7f4ec;
-      background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 60%, #12404a 100%);
-      border-bottom: 3px solid var(--gold);
-      padding: calc(clamp(2.5rem, 6vw, 4.5rem) + env(safe-area-inset-top, 0px)) 0 clamp(2rem, 4.5vw, 3rem);
+    .duo{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+    .duo .card{display:flex;align-items:center;gap:1rem}
+    .duo img{flex:0 0 auto;width:96px;mix-blend-mode:multiply}
+    .duo .imgs{display:flex;gap:.25rem;flex:0 0 auto}
+    .duo .imgs img{width:84px}
+    .duo h3{margin:0 0 .2rem;font-family:var(--font-head);font-weight:600;font-size:1.3rem;line-height:1.2}
+    .duo p{margin:0;font-weight:700;line-height:1.4}
+
+    .cierre{margin-top:1.5rem;padding:1.25rem 1.5rem;border-radius:var(--radius);background:var(--orange);text-align:center;font-family:var(--font-head);font-weight:700;font-size:clamp(1.5rem,4.2vw,2.3rem);line-height:1.15;color:var(--purple);
+      -webkit-text-stroke:.14em var(--cream);paint-order:stroke fill}
+
+    .poster{margin:0}
+    .poster img{width:min(100%,520px);margin:0 auto;border-radius:var(--radius);box-shadow:0 8px 0 rgba(44,15,94,.14)}
+    .poster figcaption{margin-top:.8rem;text-align:center;font-size:.95rem}
+    .poster a{color:var(--blue);font-weight:700}
+
+    .download{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.25rem;border-radius:999px;background:var(--purple);color:#fff;text-decoration:none;font-weight:800;font-size:.95rem}
+    .download:hover{background:#431b8a}
+    a:focus-visible,video:focus-visible,.download:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+    .reference-list{list-style:none;counter-reset:ref;margin:0;padding:0;background:#fff;border:2px solid var(--line);border-radius:var(--radius);font-family:var(--font-serif);font-size:clamp(1rem,2.2vw,1.06rem);line-height:1.7;color:#2b2140}
+    .reference-list li{counter-increment:ref;position:relative;padding:1.1rem 1.25rem 1.1rem 3.6rem;border-bottom:1px solid var(--line)}
+    .reference-list li:last-child{border-bottom:0}
+    .reference-list li::before{content:counter(ref);position:absolute;left:1.1rem;top:1.1rem;display:grid;place-items:center;width:1.75rem;height:1.75rem;border-radius:50%;background:var(--lilac-soft);color:var(--purple);font-family:var(--font-body);font-size:.8rem;font-weight:800;line-height:1}
+    .reference-list p{margin:0;overflow-wrap:anywhere}
+    .reference-list a{color:var(--blue);text-underline-offset:3px}
+
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+    @media(max-width:960px){.sintomas{grid-template-columns:repeat(3,1fr)}.duo{grid-template-columns:1fr}}
+    @media(max-width:900px){
+      .layout{grid-template-columns:1fr}
+      .rail{position:static;height:auto;overflow:visible;padding-top:calc(1.5rem + env(safe-area-inset-top,0px))}
+      .nav{display:none}
+      .main{padding-bottom:calc(2rem + env(safe-area-inset-bottom,0px))}
     }
-
-    /* Anillo de seis lados (motivo de la molécula de fructosa), solo decorativo */
-    .hero::before {
-      content: "";
-      position: absolute;
-      top: -80px; right: -120px;
-      width: 520px; height: 520px;
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6l38 22v44L50 94 12 72V28z' fill='none' stroke='%23d9bd84' stroke-width='1'/%3E%3Cpath d='M50 22l24 14v28L50 78 26 64V36z' fill='none' stroke='%23d9bd84' stroke-width='0.6'/%3E%3C/svg%3E") center / contain no-repeat;
-      opacity: 0.16;
-      pointer-events: none;
+    @media(max-width:760px){
+      .steps{grid-template-columns:repeat(2,1fr);gap:1.5rem 1rem}
+      .steps li::before{left:calc(50% - 68px)}
     }
-
-    .hero .wrap { position: relative; }
-
-    h1 {
-      margin: 0;
-      max-width: 22ch;
-      font-family: var(--font-serif);
-      font-weight: 600;
-      font-size: clamp(1.85rem, 5.2vw, 3.2rem);
-      line-height: 1.14;
-      letter-spacing: -0.015em;
-      text-wrap: balance;
+    @media(max-width:520px){
+      .enzima{grid-template-columns:1fr;text-align:center}
+      .enzima img{margin:0 auto}
+      .sintomas{grid-template-columns:repeat(2,1fr)}
+      .sintomas li:last-child{grid-column:1/-1}
+      .head{flex-direction:column;align-items:stretch}
+      .download{width:100%}
+      .reference-list li{padding:1rem 1rem 1rem 3.1rem}
+      .reference-list li::before{left:.8rem;top:1rem}
+      .duo .card{flex-direction:column;text-align:center}
     }
-
-    .credits {
-      margin-top: clamp(1.75rem, 4vw, 2.75rem);
-      padding-top: clamp(1.25rem, 3vw, 1.75rem);
-      border-top: 1px solid rgba(217, 189, 132, 0.45);
-      display: grid;
-      grid-template-columns: 1.7fr 1fr;
-      gap: 1.75rem clamp(1.5rem, 5vw, 4rem);
-    }
-
-    .credits h2 {
-      margin: 0 0 0.6rem;
-      font-family: var(--font-sans);
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--gold-light);
-    }
-
-    .credits ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.35rem 2rem;
-      font-family: var(--font-serif);
-      font-size: 1.08rem;
-      line-height: 1.4;
-    }
-
-    .credits p {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 1.08rem;
-      line-height: 1.4;
-    }
-
-    /* ---------- Contenido ---------- */
-    main { padding: clamp(2rem, 5vw, 3.5rem) 0 clamp(2.5rem, 6vw, 4.5rem); }
-
-    .panel {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: 0 1px 2px rgba(11, 36, 48, 0.05), 0 12px 32px rgba(11, 36, 48, 0.07);
-      padding: clamp(1.1rem, 3.5vw, 2.25rem);
-    }
-
-    .panel + .panel { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
-
-    .section-heading {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem 1.5rem;
-      margin-bottom: 1.5rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    h2.title {
-      position: relative;
-      margin: 0;
-      font-family: var(--font-serif);
-      font-weight: 600;
-      font-size: clamp(1.35rem, 3.2vw, 1.8rem);
-      line-height: 1.2;
-    }
-
-    .download {
-      flex: 0 0 auto;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 0.6rem 1.15rem;
-      border-radius: var(--radius);
-      background: var(--navy);
-      color: #fff;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .download:hover { background: #14404f; }
-
-    a:focus-visible, video:focus-visible, .download:focus-visible {
-      outline: 3px solid var(--teal);
-      outline-offset: 3px;
-    }
-
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-    }
-
-    .video-frame {
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: #041014;
-      aspect-ratio: 16 / 9;
-    }
-    .video-frame video { display: block; width: 100%; height: 100%; object-fit: contain; }
-
-    /* ---------- Referencias ---------- */
-    .reference-list {
-      list-style: none;
-      counter-reset: ref;
-      margin: 0;
-      padding: 0;
-      font-family: var(--font-serif);
-      font-size: clamp(1rem, 2.2vw, 1.06rem);
-      line-height: 1.7;
-      color: #22333a;
-    }
-
-    .reference-list li {
-      counter-increment: ref;
-      position: relative;
-      padding: 1rem 0 1rem 2.6rem;
-      border-bottom: 1px solid var(--line);
-    }
-    .reference-list li:last-child { border-bottom: 0; padding-bottom: 0; }
-    .reference-list li:first-child { padding-top: 0; }
-
-    .reference-list li::before {
-      content: counter(ref) ".";
-      position: absolute;
-      left: 0;
-      top: 1rem;
-      width: 2rem;
-      font-family: var(--font-sans);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--gold);
-      text-align: right;
-    }
-    .reference-list li:first-child::before { top: 0.2rem; }
-
-    .reference-list p { margin: 0; overflow-wrap: anywhere; }
-
-    .reference-list a {
-      color: var(--teal);
-      text-decoration-color: rgba(23, 100, 106, 0.4);
-      text-underline-offset: 3px;
-    }
-    .reference-list a:hover { text-decoration-color: currentColor; }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 760px) {
-      .credits { grid-template-columns: 1fr; }
-      .hero::before { width: 340px; height: 340px; top: -60px; right: -110px; }
-    }
-
-    @media (max-width: 520px) {
-      .wrap { width: calc(100% - 1.5rem); }
-      .credits ul { grid-template-columns: 1fr; }
-      .section-heading { flex-direction: column; align-items: stretch; }
-      .download { width: 100%; }
-      .reference-list li { padding-left: 2.1rem; }
-      .reference-list li::before { width: 1.6rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-    @media print {
-      .hero { background: none; color: #000; border-bottom: 1px solid #000; }
-      .hero::before, .download, .video-frame { display: none; }
-      .credits h2 { color: #000; }
-      .panel { box-shadow: none; border: 0; padding: 0; }
-    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{.rail{position:static;height:auto;background:none}.nav,.download,.video-frame{display:none}}
   </style>
 </head>
 
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <h1>Referencias utilizadas para la creación y el estudio de la feria</h1>
+  <div class="layout">
+    <header class="rail">
+      <img class="logo" src="img/logo.png" alt="UPDS, Facultad de Ciencias de la Salud" width="627" height="143">
+
+      <div>
+        <h1>¡Cuidado con la fruta!</h1>
+        <p class="tema">Intolerancia hereditaria a la fructosa</p>
+      </div>
 
       <div class="credits">
-        <section aria-labelledby="autores">
-          <h2 id="autores">Autores</h2>
-          <ul>
-            <li>Silva Leite, Layla</li>
-            <li>Araujo Rocha, Bernardo</li>
-            <li>Puma Arandia, Andrés José</li>
-            <li>Gomes Santos, João Breno</li>
-            <li>Pereira Campos, Itana</li>
+        <h2>Autores</h2>
+        <ul>
+          <li>Silva Leite, Layla</li>
+          <li>Araujo Rocha, Bernardo</li>
+          <li>Puma Arandia, Andrés José</li>
+          <li>Gomes Santos, João Breno</li>
+          <li>Pereira Campos, Itana</li>
+        </ul>
+        <h2>Docente tutor</h2>
+        <p>Ana Maria Blanco</p>
+      </div>
+
+      <nav class="nav" aria-label="Secciones">
+        <a href="#video">Video</a>
+        <a href="#mecanismo">Qué ocurre en el organismo</a>
+        <a href="#sintomas">Síntomas</a>
+        <a href="#diagnostico">Diagnóstico y tratamiento</a>
+        <a href="#poster">Póster</a>
+        <a href="#referencias">Referencias</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <div class="inner">
+
+        <section class="block" id="video" aria-labelledby="video-title">
+          <h2 class="t" id="video-title">Video de presentación</h2>
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" aria-label="Video de presentación del trabajo de Bioquímica">
+              <source src="Rick%20Astley%20%20%20Never%20Gonna%20Give%20You%20Up.mp4" type="video/mp4">
+              Su navegador no admite video HTML5.
+            </video>
+          </div>
+        </section>
+
+        <section class="block" id="mecanismo" aria-labelledby="mec-title">
+          <h2 class="t" id="mec-title">¿Qué ocurre en el organismo?</h2>
+          <div class="card">
+            <div class="enzima">
+              <img src="img/enzima.png" alt="Ilustración de una enzima rota y triste" width="315" height="255">
+              <div>
+                <h3>Falta una enzima: aldolasa B</h3>
+                <p class="pill">Gen ALDOB – herencia autosómica recesiva</p>
+              </div>
+            </div>
+
+            <ol class="steps">
+              <li><div class="ico"><img src="img/paso1.png" alt=""></div>Comes fructosa</li>
+              <li><div class="ico"><img src="img/paso2.png" alt=""></div>Se acumula fructosa-1-fosfato</li>
+              <li><div class="ico"><img src="img/paso3.png" alt=""></div>Se acaba la energía (ATP)</li>
+              <li><div class="ico"><img src="img/paso4.png" alt=""></div>¡Hipoglucemia!</li>
+            </ol>
+
+            <p class="glucagon">El glucagón no ayuda</p>
+          </div>
+        </section>
+
+        <section class="block" id="sintomas" aria-labelledby="sin-title">
+          <h2 class="t" id="sin-title">Síntomas</h2>
+          <ul class="sintomas">
+            <li><img src="img/sint1.png" alt="" loading="lazy">Vómitos</li>
+            <li><img src="img/sint2.png" alt="" loading="lazy">Sudor frío</li>
+            <li><img src="img/sint3.png" alt="" loading="lazy">Palidez</li>
+            <li><img src="img/sint4.png" alt="" loading="lazy">Hígado grande</li>
+            <li><img src="img/sint5.png" alt="" loading="lazy">Odio a los dulces</li>
           </ul>
         </section>
-        <section aria-labelledby="tutor">
-          <h2 id="tutor">Docente tutor</h2>
-          <p>Ana Maria Blanco</p>
+
+        <section class="block" id="diagnostico" aria-labelledby="dx-title">
+          <h2 class="t" id="dx-title">Diagnóstico y tratamiento</h2>
+          <div class="duo">
+            <div class="card">
+              <img src="img/adn.png" alt="" loading="lazy">
+              <div>
+                <h3>Se diagnostica con</h3>
+                <p>ADN (gen ALDOB)</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="imgs">
+                <img src="img/dieta.png" alt="" loading="lazy">
+                <img src="img/vitc.png" alt="" loading="lazy">
+              </div>
+              <div>
+                <h3>Se trata con</h3>
+                <p>Dieta sin fructosa, sacarosa y sorbitol + vitamina C</p>
+              </div>
+            </div>
+          </div>
+          <p class="cierre">Con dieta estricta tienes una vida normal</p>
         </section>
-      </div>
-    </div>
-  </header>
 
-  <main class="wrap">
-    <section class="panel" aria-labelledby="video-title">
-      <h2 id="video-title" class="sr-only">Video de presentación</h2>
-      <div class="video-frame">
-        <video controls playsinline preload="metadata" aria-label="Video de presentación del trabajo de Bioquímica">
-          <source src="Rick%20Astley%20%20%20Never%20Gonna%20Give%20You%20Up.mp4" type="video/mp4">
-          Su navegador no admite video HTML5.
-        </video>
-      </div>
-    </section>
+        <section class="block" id="poster" aria-labelledby="poster-title">
+          <h2 class="t" id="poster-title">Póster</h2>
+          <figure class="poster">
+            <a href="img/poster.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="img/poster.jpg" alt="Póster científico-educativo: ¡Cuidado con la fruta! Intolerancia hereditaria a la fructosa" width="1190" height="1683" loading="lazy">
+            </a>
+            <figcaption><a href="img/poster.jpg" target="_blank" rel="noopener noreferrer">Abrir póster en tamaño completo</a></figcaption>
+          </figure>
+        </section>
 
-    <section class="panel" aria-labelledby="references-title">
-      <div class="section-heading">
-        <h2 id="references-title" class="title">Referencias bibliográficas</h2>
-        <a class="download" href="referencias.txt" download aria-label="Descargar archivo de referencias en formato TXT">Descargar .txt</a>
-      </div>
-
-      <ol class="reference-list">
+        <section class="block" id="referencias" aria-labelledby="references-title">
+          <div class="head">
+            <h2 class="t" id="references-title">Referencias bibliográficas</h2>
+            <a class="download" href="referencias.txt" download aria-label="Descargar archivo de referencias en formato TXT">Descargar .txt</a>
+          </div>
+          <ol class="reference-list">
         <li>
           <p>Rodrigues JFM. Hipoglicémia - Da Bioquímica à Clínica [dissertação de mestrado]. Lisboa: Universidade Lusófona de Humanidades e Tecnologias; 2014. <a href="https://recil.ulusofona.pt/server/api/core/bitstreams/e525cb70-09fb-4076-9faa-2992d9b91b55/content" target="_blank" rel="noopener noreferrer">Disponible en</a>.</p>
         </li>
@@ -338,7 +299,10 @@
           <p>Ali M, Rellos P, Cox TM. Hereditary fructose intolerance. J Med Genet. 1998;35(5):353-365. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1051277/" target="_blank" rel="noopener noreferrer">Disponible en</a>.</p>
         </li>
       </ol>
-    </section>
-  </main>
+        </section>
+
+      </div>
+    </main>
+  </div>
 </body>
 </html>
